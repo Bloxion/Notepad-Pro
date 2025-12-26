@@ -1,0 +1,27 @@
+{
+  "name": "notepadPro",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.26.1",
+  "dependencies": {
+    "@tiptap/core": "^3.14.0",
+    "@tiptap/extension-image": "^3.14.0",
+    "@tiptap/extension-link": "^3.14.0",
+    "@tiptap/starter-kit": "^3.14.0",
+    "file-saver": "^2.0.5",
+    "html-docx-js": "^0.3.1",
+    "html-to-pdfmake": "^2.5.32",
+    "jszip": "^3.10.1",
+    "nanoid": "^5.1.6",
+    "pdfmake": "^0.2.21",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  }
+}
